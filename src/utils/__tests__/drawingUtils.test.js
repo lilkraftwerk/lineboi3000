@@ -1,4 +1,3 @@
-import 'jest-canvas-mock';
 import { toMatchImageSnapshot } from 'jest-image-snapshot';
 import { zShape } from '../../../tests/LineFixtures';
 import {

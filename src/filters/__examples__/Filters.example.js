@@ -8,8 +8,6 @@ import {
 import { drawLines } from '../../utils/drawingUtils';
 import { createTestCanvas } from '../../utils/testUtils';
 
-import 'jest-canvas-mock';
-
 import Distort from '../Distort';
 import Dots from '../Dots';
 import Exes from '../Exes';

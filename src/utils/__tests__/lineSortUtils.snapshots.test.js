@@ -2,7 +2,6 @@ import { toMatchImageSnapshot } from 'jest-image-snapshot';
 import { drawLines } from '../drawingUtils';
 import { createTestCanvas } from '../testUtils';
 
-import 'jest-canvas-mock';
 import { drawnRandomLines } from '../../../tests/LineFixtures';
 import {
     getStartAndEndPointsOfCoords,
