@@ -57,7 +57,7 @@ ALL_FILTERS.forEach(({ name, filter, initSettings }) => {
 
             const filteredPointArrays = filter({
                 pointArrays,
-                filterSettings: initSettings
+                filterSettings: initSettings()
             });
 
             const valid = isPointArrayContainerValid(filteredPointArrays);
