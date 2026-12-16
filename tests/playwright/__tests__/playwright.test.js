@@ -14,10 +14,10 @@ const imageSnapshotOptions = {
 };
 let app;
 describe('App Tests', () => {
-    let mainPage;
+    let page;
 
+    // Timeouts for this suite are set on the e2e project in vitest.config.mjs.
     beforeAll(async () => {
-        jest.setTimeout(30000);
         app = await electron.launch({
             path: electronPath,
             args: [path.join(__dirname, '..', '..', '..')]
@@ -45,7 +45,7 @@ describe('App Tests', () => {
         while (true) {
             // find index.html amidst the background windows
             page = await app.waitForEvent('window');
-            title = await page.url()?.split('/').pop();
+            const title = await page.url()?.split('/').pop();
             if (title === 'index.html') {
                 break;
             }

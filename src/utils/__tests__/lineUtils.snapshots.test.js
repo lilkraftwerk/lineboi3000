@@ -1,4 +1,3 @@
-import 'jest-canvas-mock';
 import { toMatchImageSnapshot } from 'jest-image-snapshot';
 import { makeVerticalLinesPointArrays } from '../../../tests/LineFixtures';
 import { allPointsBetweenTwoCoords } from '../coordUtils';

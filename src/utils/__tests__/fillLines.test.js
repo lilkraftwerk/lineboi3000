@@ -1,4 +1,3 @@
-import 'jest-canvas-mock';
 import { toMatchImageSnapshot } from 'jest-image-snapshot';
 import { circleLine, zShape } from '../../../tests/LineFixtures';
 import { drawCircles, drawLines, drawSquares } from '../drawingUtils';
