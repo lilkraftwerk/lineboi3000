@@ -17,7 +17,7 @@
         "reset": "rimraf ./node_modules; rimraf package-lock.json; npm i",
         "esbuild:dev": "node ./esbuild.build.mjs --dev --watch",
         "esbuild:prod": "node ./esbuild.build.mjs",
-        "cncserver": "node ./node_modules/cncserver --corsDomain=* --botType=axidraw --serialPath=$(node ./src/plotting/getPort.js)",
+        "cncserver": "node ./node_modules/@alexrudd2/cncserver --corsDomain=* --botType=axidraw --serialPath=$(node ./src/plotting/getPort.js)",
         "postcncserver": "npm run clean-up",
         "clean-up": "rm /tmp/app.cncserver",
         "format": "concurrently \"npm:style:fix\" \"npm:biome:fix\"",
