@@ -3,7 +3,7 @@ jobs:
     build:
         working_directory: ~/lineboi3000
         docker:
-            - image: cimg/node:26.13.1
+            - image: cimg/node:26.15.1
         steps:
             - checkout
             - run:
